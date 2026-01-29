@@ -1,0 +1,12 @@
+<odoo>
+    <menuitem id="menu_visitor_root" name="Visitor Tracking" sequence="10"/>
+
+    <menuitem id="menu_visitor" name="Visitors" parent="menu_visitor_root" action="action_visitor"/>
+    
+    <record id="action_visitor" model="ir.actions.act_window">
+        <field name="name">Visitors</field>
+        <field name="res_model">ip.visitor</field>
+        <field name="view_mode">tree,form</field>
+        <field name="view_id" ref="view_visitor_tree"/>
+    </record>
+</odoo>

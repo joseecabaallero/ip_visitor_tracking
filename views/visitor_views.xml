@@ -1,0 +1,38 @@
+<odoo>
+    <record id="view_visitor_form" model="ir.ui.view">
+        <field name="name">visitor.form</field>
+        <field name="model">ip.visitor</field>
+        <field name="arch" type="xml">
+            <form string="Visitor Tracking">
+                <sheet>
+                    <group>
+                        <field name="ip_address"/>
+                        <field name="country"/>
+                        <field name="city"/>
+                        <field name="latitude"/>
+                        <field name="longitude"/>
+                        <field name="isp"/>
+                        <field name="organization"/>
+                        <field name="visit_time"/>
+                    </group>
+                    <footer>
+                        <button name="get_geolocation" type="object" string="Registrar Visitante" class="btn-primary"/>
+                    </footer>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_visitor_tree" model="ir.ui.view">
+        <field name="name">visitor.tree</field>
+        <field name="model">ip.visitor</field>
+        <field name="arch" type="xml">
+            <tree string="Visitors">
+                <field name="ip_address"/>
+                <field name="country"/>
+                <field name="city"/>
+                <field name="visit_time"/>
+            </tree>
+        </field>
+    </record>
+</odoo>
