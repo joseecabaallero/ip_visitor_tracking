@@ -8,11 +8,10 @@
     'depends': ['base', 'website'],
     'data': [
         'security/ir.model.access.csv',
-        'views/visitor_menu.xml',
         'views/visitor_views.xml',
+        'views/visitor_menu.xml',
     ],
     'installable': True,
     'application': True,
-    'license': 'LGPL-3',
     'icon': ['/ip_visitor_tracking/static/description/icon.png'],
 }
